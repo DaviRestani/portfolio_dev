@@ -1,0 +1,38 @@
+.info {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  min-height: 100vh;
+
+  background-image: url('assets/Background_Intro.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: 'Maven Pro', sans-serif;
+  color: #E2E4E9;
+}
+
+.info-header {
+  display: grid;
+  place-items: center;
+}
+
+.info .profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 56px; /* Espaço entre a imagem e o primeiro p */
+  border: 3px solid #fff;
+}
+
+.info-header p:first-of-type {
+  margin-bottom: 8px; /* Espaço entre o primeiro p e o h2 */
+}
+
+.info-header h2 {
+  font-size: 2rem;
+  margin: 0;
+}
