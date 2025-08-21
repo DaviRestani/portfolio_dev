@@ -189,3 +189,66 @@
   font-family: 'Maven Pro', sans-serif;
 }
 
+/*---Contato---*/
+
+.grid-contato {
+  display: flex;
+  justify-content: center; 
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  font-family: 'Maven Pro', sans-serif;;
+}
+
+.contatoCard {
+  width: 400px;
+  height: 68px;
+  background-color: #292C34; /* cinza */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+  border-radius: 8px;
+  gap: 1rem;
+  color: #C0C4CE;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Maven Pro', sans-serif;
+}
+
+.contatoCard:hover {
+  transform: translateY(-5px);
+}
+
+.contato {
+  background-image: url(assets/Background_Contacts.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 4rem 2rem;
+  text-align: center;
+  font-family: 'Maven Pro', sans-serif;
+}
+
+.contato p:first-of-type {
+  color: #BB72E9; 
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 0.5rem;
+}
+
+.contato h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #E2E4E9; 
+  margin-bottom: 1rem;
+}
+
+.contato p:last-of-type {
+  color: #C0C4CE; 
+  font-size: 16px;
+  margin-bottom: 2rem;
+}
+
+
