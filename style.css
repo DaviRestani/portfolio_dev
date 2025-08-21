@@ -64,9 +64,9 @@
 
 .grid-projetos {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* sempre 3 colunas */
-  gap: 1.5rem;
-  justify-content: center;
+  grid-template-columns: repeat(3, 330px); /* sempre 3 colunas */
+  gap: 2.5rem;
+  justify-content: space-evenly;
 }
 
 .card {
@@ -109,5 +109,83 @@
   font-size: 0.95rem;
   color: #C0C4CE;
   line-height: 1.5;
+}
+
+/* Meus serviços */
+.servicos {
+  padding: 3rem 0;
+  background-color: #0D0E11;
+  font-family: 'Maven Pro', sans-serif;
+}
+
+.servicos header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.servicos header p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #e1624f;
+  margin-bottom: 0.5rem;
+}
+
+.servicos header h3 {
+  font-size: 2rem;
+  color: #E2E4E9;
+}
+
+.grid-servicos {
+  display: grid;
+  grid-template-columns: repeat(3, 280px); /* sempre 3 colunas */
+  gap: 1rem;
+  justify-content: space-evenly;
+  padding: 1rem 0;
+}
+
+.serviceCard {
+  width: 280px;
+  height: 155px;
+  background: #0D0E11;
+  padding: 1.5rem;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.serviceCard:hover {
+  transform: translateY(-5px);
+}
+
+.serviceCard img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  max-width: 250px;
+  aspect-ratio: 1 / 1; 
+  object-fit: cover;  
+  border-radius: 8px;
+  margin: 0 auto 1rem 0;
+}
+
+.serviceCard h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #E2E4E9;
+  font-weight: 600;
+  font-family: 'Maven Pro', sans-serif;
+}
+
+.serviceCard p {
+  font-size: 0.95rem;
+  color: #C0C4CE;
+  line-height: 1.5;
+  font-family: 'Maven Pro', sans-serif;
 }
 
